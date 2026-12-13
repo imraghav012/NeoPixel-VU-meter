@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 6.97h | 4 |
+| Week 4 | Tier 1 | 4.2h | 4 |
 
 ## Contents
 
@@ -23,13 +23,13 @@
 
 ### 2026-10-31: Work session
 
-**2.77h**
+**1.38h** _(2.77h logged, adjusted by a reviewer)_
 
 [Timelapse](https://lookout.hackclub.com/api/media/e469beb0-e4cd-4d27-adcb-924bccc53915/video.mp4)
 
 ### 2026-11-01: I made the
 
-**1.92h**
+**1.65h** _(1.92h logged, adjusted by a reviewer)_
 
 I made the
 
@@ -37,13 +37,13 @@ I made the
 
 ### 2026-11-01: Work session
 
-**1.53h**
+**0.83h** _(1.53h logged, adjusted by a reviewer)_
 
 [Timelapse](https://lookout.hackclub.com/api/media/fd47a7e3-2f9b-479b-8668-4f0a8011a575/video.mp4)
 
 ### 2026-11-01: Final sprint:
 
-**0.75h**
+**0.33h** _(0.75h logged, adjusted by a reviewer)_
 
 Final sprint:
 I finished the firmware, BOM, github repo, readme etc. I got pretty confused about one part of the BOM though, because my dad has Prime but I dont so obviously he would order, so I just put 0 for the shipping cost of those specific items.
